@@ -165,7 +165,7 @@ const ContactForm = () => {
   };
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[url('contact1.jpg')] bg-cover bg-center bg-no-repeat bg-blend-overlay ">
+    <div className="relative min-h-screen overflow-hidden bg-[url('/contact1.jpg')] bg-cover bg-center bg-no-repeat bg-blend-overlay ">
       {/* Animated Background Elements */}
       <motion.div 
         className="absolute inset-0 bg-gradient-to-br from-teal-900/5 to-cyan-800/5"

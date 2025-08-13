@@ -21,7 +21,7 @@ const AboutUs = () => {
         {/* Background image */}
         <div 
           className="absolute inset-0 bg-cover bg-center z-0" 
-          style={{ backgroundImage: "url('founder.jpg')" }}
+          style={{ backgroundImage: "url('/founder.jpg')" }}
         ></div>
         
         {/* Floating particles */}
@@ -152,9 +152,9 @@ const AboutUs = () => {
       </section>
 
       {/* Why Choose Us Section - Updated Background */}
-      <section className="py-16 relative overflow-hidden">
+      <section className="py-16 bg-gradient-to-r from-slate-300 to-slate-500 relative overflow-hidden">
        
-        <div className="absolute inset-0 bg-[url('contact1.jpg')] bg-cover bg-center"></div> {/* Decorative elements */}
+        <div className="absolute inset-0 bg-[url('/contact1.jpg')] bg-cover bg-center"></div> {/* Decorative elements */}
         <div className="absolute top-0 left-0 w-full h-full opacity-10">
           {[...Array(8)].map((_, i) => (
             <div 
@@ -316,7 +316,7 @@ const AboutUs = () => {
       </section>
 
       {/* Partnership Opportunities - Enhanced with Nature-Inspired Buttons */}
-      <section className="py-16 bg-[conic-gradient(at_bottom,_var(--tw-gradient-stops))] from-[#655d8a] via-[#7897ab] to-[#d885a3] relative overflow-hidden">
+      <section className="py-16 relative overflow-hidden">
          <div className="absolute inset-0 bg-[url('joinhands.jpg')] bg-cover bg-center"></div>
 
         {/* Decorative elements */}
@@ -338,7 +338,7 @@ const AboutUs = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
             <motion.h2 
-              className="text-3xl md:text-4xl font-bold text-white mb-4"
+              className="text-3xl md:text-4xl font-bold text-blue mb-4"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}

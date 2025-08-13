@@ -24,10 +24,10 @@ const Founder = ({ foundersData, teamMembersData, initiativesData }) => {
       ]
     },
     {
-      name: "DILLESWARI N",
+      name: "DHILLESWARI ",
       title: "Co-Founder & CTO",
-      qualification: "M.Tech in Electronics and Communications",
-      description: "With over 15 years in renewable energy technologies, she pioneered solar microgrid solutions for rural India. Her technical expertise drives our innovation in smart energy systems.",
+      qualification: "Degree Graduate",
+      description: "Urge to protect our mother earth. Her technical expertise drives our innovation in smart energy systems.",
       vision: "To make renewable energy accessible and affordable for every Indian household through technological innovation and community empowerment.",
       img: "/founder1-placeholder.jpg",
       social: {
@@ -144,7 +144,7 @@ const Founder = ({ foundersData, teamMembersData, initiativesData }) => {
 
   return (
    <div
-  className=" bg-[url('founder1.jpg')] bg-cover bg-center py-16 px-4 sm:px-6 lg:px-8"
+  className=" bg-[url('/founder1.jpg')] bg-cover bg-center py-16 px-4 sm:px-6 lg:px-8"
 >
       {/* Decorative background elements */}
       <div className="fixed inset-0 overflow-hidden opacity-10 pointer-events-none">
@@ -180,7 +180,7 @@ const Founder = ({ foundersData, teamMembersData, initiativesData }) => {
               initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="bg-gradient-to-r from-neutral-100 to-stone-100 rounded-xl shadow-lg overflow-hidden relative z-10 hover:shadow-xl transition-shadow duration-300"
+              className="bg-gradient-to-r from-emerald-100 to-emerald-300 rounded-xl shadow-lg overflow-hidden relative z-10 hover:shadow-xl transition-shadow duration-300"
             >
               <div className="p-6 sm:p-8">
                 <div className="flex flex-col sm:flex-row gap-6">
